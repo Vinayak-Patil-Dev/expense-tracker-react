@@ -44,11 +44,6 @@ expense-tracker-react/
    ```
 5. Open `http://localhost:3000` in your browser.
 
-## Resume Bullet Points (example)
-- Developed a responsive expense tracker using React.js, implementing component-based architecture with reusable form, list, and item components.
-- Used React Hooks (useState, useMemo) to manage state and optimize re-renders for real-time total calculation and category filtering.
-- Designed a clean, mobile-friendly UI with custom CSS using Flexbox and a card-based layout.
-
 ## Possible Enhancements
 - Add local storage to persist data between sessions
 - Add charts (e.g., pie chart of spending by category) using Chart.js or Recharts
